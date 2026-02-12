@@ -25,11 +25,12 @@ function App() {
 
   return (
     <>
-     <div className="register-form">
+     <div className="register-form" onSubmit={handleSubmit}>
       <h1>
         Register
       </h1>
-      <label htmlFor="First Name">First Name</label>
+      <form action="">
+        <label htmlFor="First Name">First Name</label>
       <input type="name" name="firstName" />
       
       <label htmlFor="Last Name">Last Name</label>
@@ -44,7 +45,9 @@ function App() {
       <label htmlFor="Password">Password</label>
       <input type="text" name="password" />
 
-      <button type="submit" onSubmit={handleSubmit}>Create account</button>
+      <button type="submit" >Create account</button>
+      </form>
+      
      </div>
     </>
   )
