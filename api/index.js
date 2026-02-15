@@ -8,7 +8,7 @@ app.use(express.json());
 
 app.get("/", (req, res) => {
   res.json(users);
-});
+});    
 
 
 app.post("/users",(req,res)=>{
