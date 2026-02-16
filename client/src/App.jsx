@@ -8,7 +8,7 @@ function App() {
   const [registerData,setRegisterData]=useState({
     firstName:"",
     lastName:"",
-    birthdDate:"",
+    birthDate:"",
     email:"",
     password:""
   })
@@ -21,6 +21,9 @@ function App() {
    }catch(err){
     console.error(err);
    }
+     const handleChange = (e) => {
+    setRegisterData({ ...registerData, [e.target.name]: e.target.value });
+  };
     
    
 
@@ -30,24 +33,7 @@ function App() {
       <h1>
         Register
       </h1>
-      <form action="">
-        <label htmlFor="First Name">First Name</label>
-      <input type="name" name="firstName" />
       
-      <label htmlFor="Last Name">Last Name</label>
-      <input type="name" name="lastName"/>
-      
-      <label htmlFor="Birth Date">Birth Date</label>
-      <input type="date" name="date" />
-      
-      <label htmlFor="Email">Email</label>
-      <input type="email" name="email" />
-      
-      <label htmlFor="Password">Password</label>
-      <input type="text" name="password" />
-
-      <button type="submit" >Create account</button>
-      </form>
       
      </div>
     </>

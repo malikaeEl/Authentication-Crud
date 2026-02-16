@@ -15,7 +15,7 @@ app.post("/users",(req,res)=>{
    const{firstName,lastName,birthDate,email,password}=req.body;
    const newUser={firstName,lastName,birthDate,email,password};
    users.push(newUser);
-   res.status(201).json(newUser);;
+   res.send("Data Saved");
 })
 
 app.listen(PORT, () => {
