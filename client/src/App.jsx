@@ -19,7 +19,7 @@ function App() {
     console.log("Data saved "+response.data);
     alert("Data saved")
    }catch(err){
-    console.error(err);
+    console.error(err.response.data.message);
    }
      const handleChange = (e) => {
     setRegisterData({ ...registerData, [e.target.name]: e.target.value });
